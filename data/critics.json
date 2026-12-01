@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24T00:29:03.626Z",
+  "updated": "2026-12-01T03:21:57.357Z",
   "pitchfork": [
     {
       "artist": "Atlas Sound",
@@ -11,20 +11,25 @@
       "reviewDate": "November 23, 2026",
       "url": "https://pitchfork.com/reviews/albums/atlas-sound-thanatos/",
       "artworkUrl": "https://media.pitchfork.com/photos/6aff1bf1a9a6e7302a17fdd2/1:1/w_450,c_limit/218d258c-b21a-4910-88d1-cdf890c692cd.jpeg"
-    },
-    {
-      "artist": "Armand Hammer",
-      "title": "Snakes &amp; Ladders",
-      "dek": "It’s a marathon and the New York duo keeps the faith, delivering another lyrical masterclass over engrossing beats from the indie rap all-stars whose work they’ve cultivated.",
-      "score": 8.3,
-      "genre": "Rap",
-      "label": "Backwoodz Studioz",
-      "reviewDate": "November 13, 2026",
-      "url": "https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
-      "artworkUrl": "https://media.pitchfork.com/photos/6af5f3f605ae8a8ec42748c2/1:1/w_450,c_limit/Armand%20Hammer%20-%20Snakes%20&%20Ladders%20album%20art.jpg"
     }
   ],
   "nme": [
+    {
+      "artist": "Star’s Revenge",
+      "album": "Star’s Revenge II",
+      "dek": "indie rock supergroup return bigger and bolder",
+      "genre": "Indie",
+      "url": "https://www.nme.com/reviews/album/stars-revenge-stars-revenge-ii-review-3976985",
+      "artworkUrl": "https://www.nme.com/wp-content/uploads/2026/11/Stars-Revenge-Credit-Nika-De-Carlo.jpg"
+    },
+    {
+      "artist": "Priya Ragu",
+      "album": "Madras",
+      "dek": "cultural symphony that reveals the power of alignment",
+      "genre": "",
+      "url": "https://www.nme.com/reviews/album/priya-ragu-madras-review-3976983",
+      "artworkUrl": "https://www.nme.com/wp-content/uploads/2026/11/Priya-Ragu-Credit-Bhumika-Sharma.jpg"
+    },
     {
       "artist": "",
       "album": "",
@@ -72,22 +77,6 @@
       "genre": "Rock",
       "url": "https://www.nme.com/reviews/album/royal-blood-dead-company-review-3975176",
       "artworkUrl": "https://www.nme.com/wp-content/uploads/2026/11/royal-blood-credit-Edward-Cooke.jpeg"
-    },
-    {
-      "artist": "Daine",
-      "album": "In Endless Awe &#038; Agony",
-      "dek": "a modern emo gothic painted in sugary pop pastels",
-      "genre": "Pop",
-      "url": "https://www.nme.com/reviews/album/daine-in-endless-awe-agony-review-3974405",
-      "artworkUrl": "https://www.nme.com/wp-content/uploads/2026/09/NMEAR_NME-DAINE-THE-COVER-2026-3-CREDIT-DEAN-PODMORE@2000x1270.jpg"
-    },
-    {
-      "artist": "Chloe Qisha",
-      "album": "Fantasize",
-      "dek": "horny, theatrical and irresistibly catchy",
-      "genre": "Pop",
-      "url": "https://www.nme.com/reviews/album/chloe-qisha-fantasize-review-3973927",
-      "artworkUrl": "https://www.nme.com/wp-content/uploads/2026/10/Chloe-Qisha-Credit-Blacksocks.jpg"
     }
   ],
   "errors": []
