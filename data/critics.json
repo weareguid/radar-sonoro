@@ -1,19 +1,15 @@
 {
-  "updated": "2026-12-01T03:21:57.357Z",
-  "pitchfork": [
-    {
-      "artist": "Atlas Sound",
-      "title": "Thanatos",
-      "dek": "Bradford Cox’s first solo album in 15 years is a haunted, autumnal meditation on all forms of decay: bodily, spiritual, political, and sonic.",
-      "score": 8.5,
-      "genre": "Rock",
-      "label": "4AD",
-      "reviewDate": "November 23, 2026",
-      "url": "https://pitchfork.com/reviews/albums/atlas-sound-thanatos/",
-      "artworkUrl": "https://media.pitchfork.com/photos/6aff1bf1a9a6e7302a17fdd2/1:1/w_450,c_limit/218d258c-b21a-4910-88d1-cdf890c692cd.jpeg"
-    }
-  ],
+  "updated": "2026-12-08T02:45:03.422Z",
+  "pitchfork": [],
   "nme": [
+    {
+      "artist": "Slayyyter",
+      "album": "Wor$t Man In America",
+      "dek": "a glittering, bruised, second act",
+      "genre": "Pop",
+      "url": "https://www.nme.com/reviews/album/slayyyter-worst-man-in-america-review-3977350",
+      "artworkUrl": "https://www.nme.com/wp-content/uploads/2026/12/Slayyyter-Credit-Press.jpg"
+    },
     {
       "artist": "Star’s Revenge",
       "album": "Star’s Revenge II",
@@ -69,14 +65,6 @@
       "genre": "Electronic",
       "url": "https://www.nme.com/reviews/album/shygirl-swallow-review-3975181",
       "artworkUrl": "https://www.nme.com/wp-content/uploads/2026/11/Shygirl-Credit-Jessica-Madavo.jpeg"
-    },
-    {
-      "artist": "Royal Blood",
-      "album": "Dead Company",
-      "dek": "Brighton riff lords flex their massive muscles",
-      "genre": "Rock",
-      "url": "https://www.nme.com/reviews/album/royal-blood-dead-company-review-3975176",
-      "artworkUrl": "https://www.nme.com/wp-content/uploads/2026/11/royal-blood-credit-Edward-Cooke.jpeg"
     }
   ],
   "errors": []
